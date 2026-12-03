@@ -1,5 +1,134 @@
 {
   "schema": 1,
   "note": "Read by FreqShow to list the model versions it can install. One entry per version; files are assets of the GitHub release named by 'release'. Entries are added when a release is published and verified; FreqShow ignores any entry whose files or hashes are missing.",
-  "models": []
+  "models": [
+    {
+      "provider": "sa3-local",
+      "model": "Stable Audio 3 small-sfx",
+      "version": "r1-f16",
+      "label": "r1 · Standard",
+      "quality": "standard",
+      "engine_min": 1,
+      "release": "sa3-small-sfx-r1",
+      "released": "2026-12-02",
+      "notes": "First release.",
+      "licence": "Stability AI Community License",
+      "licence_url": "https://stability.ai/community-license-agreement",
+      "attribution": "Powered by Stability AI",
+      "files": [
+        {
+          "name": "stable-audio-3-small-sfx-dit-0.5B-v1.0-F16.gguf",
+          "bytes": 919265984,
+          "sha256": "5927385381d7d675839f27923705bb536638d45c95e344309136d88a93b30436",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/stable-audio-3-small-sfx-dit-0.5B-v1.0-F16.gguf"
+        },
+        {
+          "name": "stable-audio-3-small-sfx-same-s-v1.0-F32.gguf",
+          "bytes": 432990496,
+          "sha256": "6868bc2b7c4e893490d505511b1a2473d13add58f7f186828b4c620d804920b7",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/stable-audio-3-small-sfx-same-s-v1.0-F32.gguf"
+        },
+        {
+          "name": "stable-audio-3-small-sfx-conditioner-v1.0-F32.gguf",
+          "bytes": 793184,
+          "sha256": "c4f253c47d8feadb236619b2fe72a5df9c6a99751382738ed4b96be7ad1bc517",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/stable-audio-3-small-sfx-conditioner-v1.0-F32.gguf"
+        },
+        {
+          "name": "t5gemma-b-b-ul2-encoder-0.3B-v1.0-F16.gguf",
+          "bytes": 563243808,
+          "sha256": "26d7da5bdbe78b1bd11ac5e4b9b7a20ed43295bdd9eb3c1159b2cee004d9de43",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/t5gemma-b-b-ul2-encoder-0.3B-v1.0-F16.gguf"
+        },
+        {
+          "name": "t5gemma-b-b-ul2-v1.0-vocab.gguf",
+          "bytes": 13838496,
+          "sha256": "d58ef75568789d5d394a67231c853803bd24778d136aa0d1990210bcdd485d32",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/t5gemma-b-b-ul2-v1.0-vocab.gguf"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 788,
+          "sha256": "cd1f7409bdbb66ef9ab053bd41f6863ca50e5eacb150637f0baeebbe6c7b32a4",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/NOTICE.txt"
+        },
+        {
+          "name": "LICENSE-STABILITY-AI-COMMUNITY.md",
+          "bytes": 11852,
+          "sha256": "d6f6b1a4dce5c852bd6d7d9482d002baf0ccdb71e662250b73be9eec8764ee8d",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/LICENSE-STABILITY-AI-COMMUNITY.md"
+        },
+        {
+          "name": "LICENSE-GEMMA-TERMS-OF-USE.md",
+          "bytes": 10541,
+          "sha256": "e77acc0d3163bb7534675045c584b4d04b387b529239fc4b3647da0a01ba4745",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/LICENSE-GEMMA-TERMS-OF-USE.md"
+        }
+      ]
+    },
+    {
+      "provider": "sa3-local",
+      "model": "Stable Audio 3 small-sfx",
+      "version": "r1-f32",
+      "label": "r1 · Full",
+      "quality": "full",
+      "engine_min": 1,
+      "release": "sa3-small-sfx-r1",
+      "released": "2026-12-02",
+      "notes": "First release.",
+      "licence": "Stability AI Community License",
+      "licence_url": "https://stability.ai/community-license-agreement",
+      "attribution": "Powered by Stability AI",
+      "files": [
+        {
+          "name": "stable-audio-3-small-sfx-dit-0.5B-v1.0-F32.gguf",
+          "bytes": 1836548800,
+          "sha256": "215c5c9027cd68c56ef726c197087abd7d3c3fd075648e106db0f82c2a77bb18",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/stable-audio-3-small-sfx-dit-0.5B-v1.0-F32.gguf"
+        },
+        {
+          "name": "stable-audio-3-small-sfx-same-s-v1.0-F32.gguf",
+          "bytes": 432990496,
+          "sha256": "6868bc2b7c4e893490d505511b1a2473d13add58f7f186828b4c620d804920b7",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/stable-audio-3-small-sfx-same-s-v1.0-F32.gguf"
+        },
+        {
+          "name": "stable-audio-3-small-sfx-conditioner-v1.0-F32.gguf",
+          "bytes": 793184,
+          "sha256": "c4f253c47d8feadb236619b2fe72a5df9c6a99751382738ed4b96be7ad1bc517",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/stable-audio-3-small-sfx-conditioner-v1.0-F32.gguf"
+        },
+        {
+          "name": "t5gemma-b-b-ul2-encoder-0.3B-v1.0-F32.gguf",
+          "bytes": 1126329120,
+          "sha256": "23868718e395c555608e33128994c39a23d509281011e52173ff28a64ab6c43c",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/t5gemma-b-b-ul2-encoder-0.3B-v1.0-F32.gguf"
+        },
+        {
+          "name": "t5gemma-b-b-ul2-v1.0-vocab.gguf",
+          "bytes": 13838496,
+          "sha256": "d58ef75568789d5d394a67231c853803bd24778d136aa0d1990210bcdd485d32",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/t5gemma-b-b-ul2-v1.0-vocab.gguf"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 788,
+          "sha256": "cd1f7409bdbb66ef9ab053bd41f6863ca50e5eacb150637f0baeebbe6c7b32a4",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/NOTICE.txt"
+        },
+        {
+          "name": "LICENSE-STABILITY-AI-COMMUNITY.md",
+          "bytes": 11852,
+          "sha256": "d6f6b1a4dce5c852bd6d7d9482d002baf0ccdb71e662250b73be9eec8764ee8d",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/LICENSE-STABILITY-AI-COMMUNITY.md"
+        },
+        {
+          "name": "LICENSE-GEMMA-TERMS-OF-USE.md",
+          "bytes": 10541,
+          "sha256": "e77acc0d3163bb7534675045c584b4d04b387b529239fc4b3647da0a01ba4745",
+          "url": "https://github.com/shawndeprey/freqshow-models/releases/download/sa3-small-sfx-r1/LICENSE-GEMMA-TERMS-OF-USE.md"
+        }
+      ]
+    }
+  ]
 }

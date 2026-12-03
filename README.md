@@ -38,7 +38,7 @@ and in `manifest.json` when the release is published.
 
 | Release | Version | Date | Notes |
 |---|---|---|---|
-| (none yet) | | | the first release follows FreqShow's spike |
+| [sa3-small-sfx-r1](https://github.com/shawndeprey/freqshow-models/releases/tag/sa3-small-sfx-r1) | r1-f16 (Standard), r1-f32 (Full) | 2026-12-02 | first release; files from the sa3.cpp maintainer's GGUF mirrors, hashed on arrival |
 
 ## Updating
 
