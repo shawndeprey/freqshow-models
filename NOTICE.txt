@@ -1,0 +1,12 @@
+This Stability AI Model is licensed under the Stability AI Community License, Copyright (c) Stability AI Ltd.
+All Rights Reserved.
+
+The files in this repository's releases are Derivative Works of Stability AI's stable-audio-3-small-sfx
+(https://huggingface.co/stabilityai/stable-audio-3-small-sfx): the original safetensors checkpoint converted to the
+GGUF file format, some tensors stored in half precision (F16). No weights were trained, fine-tuned or otherwise
+changed. The licence text is in LICENSE-STABILITY-AI-COMMUNITY.md.
+
+The text encoder (t5gemma-b-b-ul2) is a Gemma model. Gemma is provided under and subject to the Gemma Terms of Use
+found at ai.google.dev/gemma/terms (a copy: LICENSE-GEMMA-TERMS-OF-USE.md). It is likewise converted to GGUF only.
+
+Powered by Stability AI.

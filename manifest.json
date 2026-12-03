@@ -1,0 +1,5 @@
+{
+  "schema": 1,
+  "note": "Read by FreqShow to list the model versions it can install. One entry per version; files are assets of the GitHub release named by 'release'. Entries are added when a release is published and verified; FreqShow ignores any entry whose files or hashes are missing.",
+  "models": []
+}
