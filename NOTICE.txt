@@ -1,8 +1,8 @@
 This Stability AI Model is licensed under the Stability AI Community License, Copyright (c) Stability AI Ltd.
 All Rights Reserved.
 
-The files in this repository's releases are Derivative Works of Stability AI's stable-audio-3-small-sfx
-(https://huggingface.co/stabilityai/stable-audio-3-small-sfx): the original safetensors checkpoint converted to the
+The files in this repository's releases are Derivative Works of Stability AI's stable-audio-3-medium
+(https://huggingface.co/stabilityai/stable-audio-3-medium): the original safetensors checkpoint converted to the
 GGUF file format, some tensors stored in half precision (F16). No weights were trained, fine-tuned or otherwise
 changed. The licence text is in LICENSE-STABILITY-AI-COMMUNITY.md.
 
